@@ -1,0 +1,2 @@
+C:/Grakom/LearnOpenGL_Grafkom/build/CMakeFiles/edit_cache.dir
+C:/Grakom/LearnOpenGL_Grafkom/build/CMakeFiles/rebuild_cache.dir
